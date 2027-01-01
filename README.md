@@ -207,3 +207,7 @@ EPLabWork/
 - **Institution:** Department of Electronics & Telecommunication Engineering
 - **Laboratory Course:** Embedded Processors Laboratory (EP Lab)
 - **Repository:** SanTiwari07 / EP (https://github.com/SanTiwari07/EP)
+
+## Licence
+
+© 2026 Sanskar Tiwari. All rights reserved. You may view this project, but you need my written permission to use any part of it. See [LICENSE](LICENSE).

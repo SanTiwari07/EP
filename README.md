@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/banner.webp" width="100%" alt="Embedded Processors Lab">
+</p>
+
 # Embedded Processors Lab (EPL) - [2625PC32]
 
 Third Year B. Tech (T. Y. B. Tech) AY (2026-27)  
@@ -16,7 +20,7 @@ Official curriculum outline, course objectives, outcomes, and laboratory content
 
 ## Overview
 
-This repository provides production-ready, well-structured, and thoroughly commented C and C++ source code designed to fulfill the Embedded Processor (EP) laboratory curriculum. Each assignment addresses real-world microcontroller interfacing techniques, from bare-metal register manipulation to interrupt service routines, analog-to-digital conversion, pulse-width modulation, IoT networking, and hardware timer optimization.
+This repository has commented C and C++ source code designed to fulfill the Embedded Processor (EP) laboratory curriculum. Each assignment addresses real-world microcontroller interfacing techniques, from bare-metal register manipulation to interrupt service routines, analog-to-digital conversion, pulse-width modulation, IoT networking, and hardware timer optimization.
 
 All implementations follow strict embedded engineering standards:
 - Clear, step-by-step register-level configurations.
@@ -34,7 +38,7 @@ All implementations follow strict embedded engineering standards:
 | 2 | [Assignment2](Assignment2/) | PIC18F4550 | Design and develop interfacing of Pushbutton, LEDs, Relay, and Buzzer with PIC18FXXXX. | TRISB, TRISC, TRISD, Port Pull-ups, Relays, Buzzers, Active-Low Buttons |
 | 3 | [Assignment3](Assignment3/) | PIC18F4550 | Implement Timer 0 interrupt concept using PIC18F4550 uC to generate a square wave of 10 Hz frequency. | T0CON, INTCON, 16-bit Timer0, Vector Relocation (0x1008), 10 Hz Wave |
 | 4 | [Assignment4](Assignment4/) | PIC18F4550 | Design and develop a PWM based motor speed control system using CCP PWM mode using PIC18F4550 uC. | CCP1CON, PR2, T2CON, Timer 2, 4 kHz PWM, L293D Motor Driver |
-| 5 | [Assignment5](Assignment5/) | PIC18F4550 | Design and implement interfacing of 16x2 LCD module to PIC18FXXXX to display string. | HD44780 8-Bit Interface, Command/Data Sequencing, PORTE Control, PORTD Bus |
+| 5 | [Assignment5](Assignment5/) | PIC18F4550 | Toggle PORTD using a Timer 0 delay in polling mode (`todelay`) on PIC18F4550. | T0CON, 16-bit Timer0, TMR0IF Polling, PORTD |
 | 6 | [Assignment6](Assignment6/) | PIC18F4550 | Interface and program a temperature sensor with PIC18FXXXX to display real-time readings on an LCD. | LM35, 10-bit ADC (ADCON0/1/2), Channel AN0, Real-Time String Formatting |
 | 7 | [Assignment7](Assignment7/) | ESP32 (ESP-WROOM-32) | Develop an ESP32-based LED blinking program and establish Wi-Fi connectivity for IoT applications. | GPIO 23, WiFi Station Mode, Blynk IoT, Virtual Pin V0, Serial Diagnostics |
 | 8 | [Assignment8](Assignment8/) | STM32 (ARM Cortex-M) | Configure and evaluate STM32 GPIO and timer functionalities to optimize system performance. | RCC Clock Enable, GPIO Push-Pull, Hardware Timer TIM2 (PSC, ARR), Non-blocking Delays |
